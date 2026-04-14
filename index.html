@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>期中報告：時光記憶圖譜</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0d1b2a;
+            color: #e0e1dd;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        /* 上方主要展示區：左側繪圖，右側作品 */
+        #main-container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+
+        /* p5.js 畫布容器 */
+        #canvas-container {
+            width: 40%;
+            height: 100%;
+            position: relative;
+        }
+
+        /* Iframe 展示視窗 */
+        #display-window {
+            width: 60%;
+            height: 100%;
+            background-color: #1b263b;
+            border-left: 2px solid #415a77;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* 下方心得與理念區 */
+        #info-section {
+            padding: 20px 40px;
+            background-color: #1b263b;
+            border-top: 2px solid #415a77;
+            height: 200px;
+            overflow-y: auto;
+        }
+
+        h2 { color: #778da9; margin-top: 0; }
+        .tech-tag {
+            display: inline-block;
+            background: #415a77;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-container">
+        <div id="canvas-container"></div>
+        
+        <div id="display-window">
+            <iframe id="portfolio-view" src="about:blank"></iframe>
+        </div>
+    </div>
+
+    <div id="info-section">
+        <h2>設計理念：時光記憶圖譜</h2>
+        <p>本網頁以「成長」為核心概念。左側的動態藤蔓象徵學習歷程的蔓延，每一個點擊點都是這學期的一堂關鍵課程。</p>
+        <div>
+            <span class="tech-tag">Vertex 指令</span>
+            <span class="tech-tag">For 迴圈</span>
+            <span class="tech-tag">Class 物件導向</span>
+            <span class="tech-tag">Iframe 嵌入</span>
+        </div>
+        <p>透過 <strong>Vertex</strong> 繪製有機曲線，並利用 <strong>Class</strong> 封裝每一周的作業資訊，實現互動式的導覽體驗。當點擊種子節點時，右側視窗會即時載入對應的 HTML 檔案。</p>
+    </div>
+
+    <script src="sketch.js"></script>
+</body>
+</html>
